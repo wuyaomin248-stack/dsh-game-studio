@@ -1,3 +1,15 @@
+<!-- repository-notice:start -->
+> **本分支简介**：DSH 小游戏工作室：生成 2D/3D 游戏、侧栏试玩、AI 素材与单文件 HTML 导出。
+>
+> **来源**：本仓库分支来自 [ZSeven-W/dsh-game-studio](https://github.com/ZSeven-W/dsh-game-studio)，保留上游作者与贡献者署名；本分支与模型和图像服务商无默认隶属或背书关系。
+>
+> **许可**：主项目沿用 [MIT](LICENSE)，three.js、二维码与浏览器组件的许可见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+>
+> **免责声明**：图像生成可能发送提示词或参考图并消耗服务额度，局域网分享会对同网段开放生成文件。请确认素材使用权、费用和分享范围，并审查生成代码；不保证生成内容的正确性、可玩性或权利完整性。内容按“现状”提供，不作担保；保证排除与责任范围以适用法律及已有许可为准，不排除法定责任，也不增加与许可证冲突的限制。权利问题可通过[维护者 GitHub 主页](https://github.com/wuyaomin248-stack)联系。
+<!-- repository-notice:end -->
+
+---
+
 <p align="center">
   <img src="./docs/images/dsh-game-studio-logo.png" alt="DSH Game Studio" width="120" />
 </p>
